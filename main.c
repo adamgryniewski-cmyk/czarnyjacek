@@ -27,6 +27,7 @@ int main(int argc, char *argv[]) {
         printf("9. Pozyczka (Reset salda)\n");
         printf("10. GRA (BlackJack)\n");
         printf("11. Zapisz i wyjdz\n");
+        printf("\n--- Kasyno Online ---\n");
         printf("Wybor: ");
         
         if (scanf("%d", &opcja) != 1) {
